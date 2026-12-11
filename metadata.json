@@ -1,0 +1,6 @@
+{
+  "name": "Maieverything",
+  "description": "Space-themed image & video to link converter and video studio with live usage and conversion counters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
